@@ -1,0 +1,13 @@
+### primera metod es Get
+GET http://localHost:8080/api/faculties
+
+### vamos a crear
+POST http://localHost:8080/api/faculties
+Content-Type: application/json
+
+{
+    "code": 1,
+    "name": "Inginierias",
+    "address": "Cra 1 # 2 - 3"
+}
+

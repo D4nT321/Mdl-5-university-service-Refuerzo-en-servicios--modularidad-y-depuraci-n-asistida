@@ -1,0 +1,20 @@
+### prueba program
+POST http://localHost:8080/api/programs
+Content-Type: application/json
+
+{
+    "code": 3,
+    "name": "Ingenieria mecanica",
+    "facultyCode": 3,
+    "type": "PROFESIONAL",
+    "active": true
+}
+
+### Listar programas por facultad
+GET http://localHost:8080/api/programs/faculty/2 
+
+
+
+
+
+
